@@ -1,0 +1,14 @@
+C:\Users\пельмень\Desktop\C#\Lab1_Homework_Loiko\Lab1_Homework_Loiko\bin\Debug\net8.0\Lab1_Homework_Loiko.exe
+C:\Users\пельмень\Desktop\C#\Lab1_Homework_Loiko\Lab1_Homework_Loiko\bin\Debug\net8.0\Lab1_Homework_Loiko.deps.json
+C:\Users\пельмень\Desktop\C#\Lab1_Homework_Loiko\Lab1_Homework_Loiko\bin\Debug\net8.0\Lab1_Homework_Loiko.runtimeconfig.json
+C:\Users\пельмень\Desktop\C#\Lab1_Homework_Loiko\Lab1_Homework_Loiko\bin\Debug\net8.0\Lab1_Homework_Loiko.dll
+C:\Users\пельмень\Desktop\C#\Lab1_Homework_Loiko\Lab1_Homework_Loiko\bin\Debug\net8.0\Lab1_Homework_Loiko.pdb
+C:\Users\пельмень\Desktop\C#\Lab1_Homework_Loiko\Lab1_Homework_Loiko\obj\Debug\net8.0\Lab1_Homework_Loiko.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\пельмень\Desktop\C#\Lab1_Homework_Loiko\Lab1_Homework_Loiko\obj\Debug\net8.0\Lab1_Homework_Loiko.AssemblyInfoInputs.cache
+C:\Users\пельмень\Desktop\C#\Lab1_Homework_Loiko\Lab1_Homework_Loiko\obj\Debug\net8.0\Lab1_Homework_Loiko.AssemblyInfo.cs
+C:\Users\пельмень\Desktop\C#\Lab1_Homework_Loiko\Lab1_Homework_Loiko\obj\Debug\net8.0\Lab1_Homework_Loiko.csproj.CoreCompileInputs.cache
+C:\Users\пельмень\Desktop\C#\Lab1_Homework_Loiko\Lab1_Homework_Loiko\obj\Debug\net8.0\Lab1_Homework_Loiko.dll
+C:\Users\пельмень\Desktop\C#\Lab1_Homework_Loiko\Lab1_Homework_Loiko\obj\Debug\net8.0\refint\Lab1_Homework_Loiko.dll
+C:\Users\пельмень\Desktop\C#\Lab1_Homework_Loiko\Lab1_Homework_Loiko\obj\Debug\net8.0\Lab1_Homework_Loiko.pdb
+C:\Users\пельмень\Desktop\C#\Lab1_Homework_Loiko\Lab1_Homework_Loiko\obj\Debug\net8.0\Lab1_Homework_Loiko.genruntimeconfig.cache
+C:\Users\пельмень\Desktop\C#\Lab1_Homework_Loiko\Lab1_Homework_Loiko\obj\Debug\net8.0\ref\Lab1_Homework_Loiko.dll
